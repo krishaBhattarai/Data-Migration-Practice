@@ -53,3 +53,46 @@ VALUES
 
 SELECT * FROM Department;
 SELECT * FROM Employee;
+SELECT FirstName
+FROM Employee;
+SELECT SALARY 
+FROM Employee;
+SELECT FirstName, LastName
+FROM Employee;
+SELECT Salary AS MonthlySalary
+FROM Employee;
+SELECT DepartmentID AS Department
+FROM Employee;
+SELECT DISTINCT DepartmentID 
+FROM Employee;
+SELECT DISTINCT age 
+FROM Employee;
+SELECT * FROM Employee
+ORDER BY Salary Desc;
+SELECT * FROM Employee
+ORDER BY Lastname Asc;
+SELECT TOP 5 *
+FROM employee;
+SELECT * FROM Employee
+ORDER BY DepartmentId ASC, Salary ASC;
+SELECT TOP 7 *
+FROM Employee
+ORDER BY Salary DESC;
+SELECT FirstName
+FROM Employee
+ORDER BY FirstName ASC;
+SELECT id
+FROM Employee
+ORDER BY id DESC;
+SELECT * FROM Employee
+ORDER BY Age ASC;
+SELECT *
+FROM Employee
+WHERE Salary BETWEEN 45000 AND 70000
+AND DepartmentId <> 2;
+SELECT *
+FROM Employee
+WHERE FirstName LIKE '%a'
+AND IsActive = 1;
+ALTER TABLE Employee
+ADD JoiningDate DATE;
